@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ananth Hegde</title>
-<meta name="claude:search" content="A personal profile homepage for a data and AI technology executive. It shows a short bio, career timeline, focus areas, patents, education and a link to an upcoming data product ROI calculator. White page with black type, a vermilion accent and an abstract data-flow illustration, like a résumé website or portfolio homepage.">
+<meta name="claude:search" content="A personal profile homepage for a data and AI technology executive. It shows a short bio, career timeline, focus areas, granted patents, education and a link to an upcoming data product ROI calculator. White page with black type, a vermilion accent and an abstract data-flow illustration, like a résumé website or portfolio homepage.">
 <meta name="description" content="Ananth Hegde, enterprise data and AI executive. Builds data foundations and turns them into products people use.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -62,6 +62,12 @@ nav a:hover{color:var(--acc)}
 .roles{list-style:none;padding:0;margin:0 0 10px;font-size:15px;color:var(--soft)}
 .job ul.wins{margin:0;padding-left:18px}
 .job ul.wins li{margin-bottom:6px;max-width:72ch}
+.pats{display:grid}
+.pat{display:grid;grid-template-columns:170px minmax(0,1fr);gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.pat:last-child{border-bottom:1px solid var(--line)}
+@media(max-width:640px){.pat{grid-template-columns:minmax(0,1fr);gap:6px}}
+.pat h3{margin-bottom:4px}
+.num{color:var(--acc);font-weight:600;font-size:15px;margin-bottom:8px}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
 @media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
 .panel{background:var(--panel);padding:28px;border-radius:14px}
@@ -211,14 +217,48 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 </section>
 
 <section class="band" id="patents" style="padding-top:0">
-  <div class="wrap two">
-    <div class="panel">
-      <h2>Patents</h2>
-      <ul>
-        <li>Named inventor on the founding patent for the Insight Store decision intelligence platform.</li>
-        <li>Additional patents in data systems architecture, AI interaction models and data optimization, including metaverse-based data visualization, voice-enabled machine translation, data chunk optimization and normalizing disparate data formats.</li>
-      </ul>
+  <div class="wrap">
+    <h2>Patents</h2>
+    <p class="lede" style="margin-bottom:8px">Granted US patents, all assigned to JPMorgan Chase, including the founding patent behind Insight Store.</p>
+    <div class="pats">
+      <article class="pat">
+        <div class="when">Granted 2026</div>
+        <div>
+          <h3>Data visualization in the metaverse with portability to multiple metaverse channels</h3>
+          <div class="num">US 12,639,339</div>
+          <p>Brings data from many sources together, sorts it into categories and streams it to immersive devices across different metaverse platforms.</p>
+        </div>
+      </article>
+      <article class="pat">
+        <div class="when">Granted 2025 and 2026</div>
+        <div>
+          <h3>Migrating database content onto new database infrastructure</h3>
+          <div class="num">US 12,259,858 · US 12,694,002</div>
+          <p>Moves large databases to new infrastructure by sizing the migration cache, then ranking and queuing records by date and size, with progress tracked along the way.</p>
+        </div>
+      </article>
+      <article class="pat">
+        <div class="when">Granted 2025</div>
+        <div>
+          <h3>Normalizing data having disparate formats</h3>
+          <div class="num">US 12,259,887</div>
+          <p>Keeps insight records about a client current by querying each source on a schedule, saving the new values in one place and sending them on to the people who need them.</p>
+        </div>
+      </article>
+      <article class="pat">
+        <div class="when">Granted 2024</div>
+        <div>
+          <h3>Voice assistant for voice-activated machine translation</h3>
+          <div class="num">US 12,106,067</div>
+          <p>Lets people ask a data question out loud: AI turns the speech into a technical query, runs it and speaks the answer back in plain language.</p>
+        </div>
+      </article>
     </div>
+  </div>
+</section>
+
+<section class="band" id="education" style="padding-top:0">
+  <div class="wrap two">
     <div class="panel">
       <h2>Education</h2>
       <ul>
@@ -226,7 +266,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
         <li>JPMorgan Technology Executive Leadership Program</li>
         <li>AWS Certified Cloud Practitioner</li>
       </ul>
-      <h3 style="margin:22px 0 12px">What I work on</h3>
+    </div>
+    <div class="panel">
+      <h2>What I work on</h2>
       <ul class="chips">
         <li>Data and AI strategy</li><li>Data products</li><li>Decision intelligence</li><li>Cloud lakehouse</li><li>Streaming and batch platforms</li><li>Data governance and quality</li><li>GenAI enablement</li><li>Regulated data (BCBS 239)</li>
       </ul>
